@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-hero.svg" alt="N T Thilakshan — AI engineer building intelligent systems and thoughtful products" width="100%">
+  <img src="./profile-hero.svg" alt="N T Thilakshan — AI engineer building intelligent systems and thoughtful products" width="100%">
 </div>
 
 <div align="center">
@@ -50,7 +50,7 @@ My north star: build systems that are capable under the hood, clear to use, and 
 ## How I think about AI products
 
 <div align="center">
-  <img src="assets/build-principles.svg" alt="A product-building sequence: understand the need, build an intelligent product, then evaluate and improve it" width="100%">
+  <img src="./build-principles.svg" alt="A product-building sequence: understand the need, build an intelligent product, then evaluate and improve it" width="100%">
 </div>
 
 - **Start with the problem.** Use AI where it creates meaningful value, not just novelty.
