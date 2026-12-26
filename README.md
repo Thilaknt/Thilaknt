@@ -65,6 +65,26 @@ My north star: build systems that are capable under the hood, clear to use, and 
 ---
 
 <div align="center">
-  <strong>Interested in building thoughtful AI-powered products?</strong><br>
-  <a href="https://github.com/Thilaknt">Find me on GitHub</a>
+  <strong>
+    <a href="https://www.linkedin.com/in/thilakshan-n-t-9833292a6/">LinkedIn</a>
+    &nbsp; • &nbsp;
+    <a href="mailto:thilaknt95@gmail.com">Email</a>
+    &nbsp; • &nbsp;
+    <a href="https://www.hackerrank.com/profile/thilaknt95">HackerRank</a>
+    &nbsp; • &nbsp;
+    <a href="https://github.com/Thilaknt?tab=repositories">GitHub</a>
+  </strong>
 </div>
+
+<br>
+
+<div align="center">
+  <strong>
+    AI Engineering &nbsp; • &nbsp;
+    Machine Learning &nbsp; • &nbsp;
+    AI Agents &nbsp; • &nbsp;
+    Full-Stack Development
+  </strong>
+</div>
+
+<br>
