@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="184" viewBox="0 0 1200 184" fill="none">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="184" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5FAFC"/>
+      <stop offset="1" stop-color="#F5F7FF"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="105" y1="63" x2="1100" y2="119" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#159E8B"/>
+      <stop offset="1" stop-color="#5277D8"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="1199" height="183" rx="18" fill="url(#panel)" stroke="#E1E8F0"/>
+  <path d="M151 78h267m133 0h267m133 0h267" stroke="url(#stroke)" stroke-width="2" stroke-dasharray="5 7"/>
+  <g fill="#fff" stroke="url(#stroke)" stroke-width="2">
+    <circle cx="151" cy="78" r="25"/><circle cx="551" cy="78" r="25"/><circle cx="951" cy="78" r="25"/>
+  </g>
+  <g stroke="#1C6873" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M143 78h16m-8-8v16m-5-13-6-6m19 19 6 6"/>
+    <path d="m541 78 7 7 14-16"/>
+    <path d="M941 73h20M941 79h15M941 85h18"/>
+  </g>
+  <g fill="#19263A" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="151" y="132" font-size="15" font-weight="700">Understand</text>
+    <text x="551" y="132" font-size="15" font-weight="700">Build</text>
+    <text x="951" y="132" font-size="15" font-weight="700">Evaluate</text>
+    <text x="151" y="153" fill="#65758A" font-size="12">Start with the human need</text>
+    <text x="551" y="153" fill="#65758A" font-size="12">Design intelligence into a product</text>
+    <text x="951" y="153" fill="#65758A" font-size="12">Learn, refine, and earn trust</text>
+  </g>
+</svg>

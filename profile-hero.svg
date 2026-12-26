@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="24" x2="1147" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C32"/>
+    </linearGradient>
+    <linearGradient id="line" x1="800" y1="64" x2="1164" y2="327" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4DE2C5"/>
+      <stop offset="1" stop-color="#70A7FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="87" y1="286" x2="483" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4DE2C5"/>
+      <stop offset="1" stop-color="#70A7FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(238 203 -228 267 1004 96)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#246B79" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#246B79" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#A7BED9" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#glow)"/>
+  <path d="M24 90V24h66M1110 24h66v66M24 300v66h66m1020 0h66v-66" stroke="#8CA3C1" stroke-opacity=".25"/>
+
+  <text x="82" y="92" fill="#A7BED9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="3">AI ENGINEERING  /  MACHINE LEARNING</text>
+  <text x="78" y="174" fill="#F4F7FB" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="55" font-weight="700" letter-spacing="-2">N T Thilakshan</text>
+  <rect x="82" y="202" width="100" height="4" rx="2" fill="url(#accent)"/>
+  <text x="82" y="250" fill="#D1DCEB" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21">Building intelligent systems,</text>
+  <text x="82" y="280" fill="#D1DCEB" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21">thoughtful agents &amp; full-stack products.</text>
+  <text x="82" y="334" fill="#83DCCB" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2">CURIOUS BY DESIGN  ·  BUILT FOR REAL-WORLD USE</text>
+
+  <g stroke="url(#line)" stroke-width="1.5" stroke-opacity=".75">
+    <path d="M818 99h86l38 42h81"/>
+    <path d="M818 141h48l43 42h114l42-43h77"/>
+    <path d="M818 183h69l33-32h63l52 52h106"/>
+    <path d="M818 225h102l45 44h119l41-42h65"/>
+    <path d="M818 267h57l41-39h59l67 66h94"/>
+  </g>
+  <g fill="#0D1929" stroke="url(#line)" stroke-width="2">
+    <circle cx="818" cy="99" r="5"/><circle cx="818" cy="141" r="5"/><circle cx="818" cy="183" r="5"/><circle cx="818" cy="225" r="5"/><circle cx="818" cy="267" r="5"/>
+    <circle cx="942" cy="141" r="5"/><circle cx="920" cy="225" r="5"/><circle cx="997" cy="183" r="5"/><circle cx="1030" cy="267" r="5"/>
+    <circle cx="1060" cy="141" r="5"/><circle cx="1092" cy="99" r="5"/><circle cx="1092" cy="225" r="5"/><circle cx="1135" cy="183" r="5"/><circle cx="1136" cy="267" r="5"/>
+  </g>
+  <g fill="#B6C9E0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1">
+    <text x="822" y="72">LEARN</text>
+    <text x="1019" y="324">REASON</text>
+    <text x="1091" y="73">BUILD</text>
+  </g>
+</svg>
